@@ -1,5 +1,5 @@
 # discord-updater-script
-discord updater script for .deb apt packages
+discord updater script for .deb apt package
 
 you can add this line in your ```.bashrc``` :
 
